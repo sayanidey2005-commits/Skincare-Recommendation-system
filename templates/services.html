@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="services-container">
+    <div class="services-header">
+        <h1>Personalized Skincare Recommendations</h1>
+        <p>Tell us about your skin, and our AI will find the perfect products for you</p>
+    </div>
+
+    <div class="filter-section">
+        <div class="filter-grid">
+            <div class="filter-group">
+                <label for="skin_type"><i class="fas fa-user"></i> Skin Type</label>
+                <select id="skin_type">
+                    <option value="">Select Skin Type</option>
+                    <option value="oily">Oily</option>
+                    <option value="dry">Dry</option>
+                    <option value="combination">Combination</option>
+                    <option value="normal">Normal</option>
+                    <option value="sensitive">Sensitive</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="concern"><i class="fas fa-crosshairs"></i> Primary Concern</label>
+                <select id="concern">
+                    <option value="">Select Concern</option>
+                    <option value="acne">Acne & Breakouts</option>
+                    <option value="hydration">Dehydration</option>
+                    <option value="aging">Aging & Wrinkles</option>
+                    <option value="brightening">Brightening</option>
+                    <option value="sensitivity">Sensitivity & Redness</option>
+                    <option value="pores">Large Pores</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="texture"><i class="fas fa-tint"></i> Preferred Texture</label>
+                <select id="texture">
+                    <option value="any">Any Texture</option>
+                    <option value="gel">Gel</option>
+                    <option value="cream">Cream</option>
+                    <option value="serum">Serum</option>
+                    <option value="lotion">Lotion</option>
+                    <option value="oil">Oil</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="max_price"><i class="fas fa-tag"></i> Max Price ($)</label>
+                <input type="range" id="max_price" min="20" max="500" value="200" step="10">
+                <div class="price-display">$<span id="price_value">200</span></div>
+            </div>
+        </div>
+        
+        <button class="recommend-btn">
+            <i class="fas fa-magic"></i>
+            Get Personalized Recommendations
+        </button>
+    </div>
+
+    <div class="recommendations-section">
+        <h2>Recommended Products</h2>
+        <div class="recommendations-grid">
+            <div class="placeholder">
+                <i class="fas fa-search"></i>
+                <p>Select your skin type and concerns to see recommendations</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Price range display
+    const priceSlider = document.getElementById('max_price');
+    const priceValue = document.getElementById('price_value');
+    
+    if (priceSlider && priceValue) {
+        priceSlider.addEventListener('input', function() {
+            priceValue.textContent = this.value;
+        });
+    }
+</script>
+{% endblock %}

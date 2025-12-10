@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="about-container">
+    <!-- Hero Section -->
+    <section class="hero" style="padding: 6rem 2rem 4rem;">
+        <div class="hero-content">
+            <h1>About GlowGuide</h1>
+            <p>Where cutting-edge technology meets skincare expertise to revolutionize your beauty routine</p>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section" style="padding: 4rem 2rem; background: var(--white);">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                <div>
+                    <h2 style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1.5rem;">Our Mission</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-light); margin-bottom: 2rem;">
+                        At GlowGuide, we believe everyone deserves access to personalized skincare advice. 
+                        Our mission is to democratize beauty by combining artificial intelligence with 
+                        dermatological research to create truly personalized skincare recommendations.
+                    </p>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-light);">
+                        We analyze thousands of data points - from ingredient compatibility to user reviews - 
+                        to provide recommendations that are both scientifically sound and practically effective 
+                        for your unique skin needs.
+                    </p>
+                </div>
+                <div style="background: var(--gradient-light); padding: 3rem; border-radius: 20px; text-align: center;">
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem;">
+                        <div class="feature-card" style="background: var(--white);">
+                            <i class="fas fa-brain" style="color: var(--primary);"></i>
+                            <h4>Machine Learning</h4>
+                        </div>
+                        <div class="feature-card" style="background: var(--white);">
+                            <i class="fas fa-database" style="color: var(--primary);"></i>
+                            <h4>Big Data Analytics</h4>
+                        </div>
+                        <div class="feature-card" style="background: var(--white);">
+                            <i class="fas fa-robot" style="color: var(--primary);"></i>
+                            <h4>AI Algorithms</h4>
+                        </div>
+                        <div class="feature-card" style="background: var(--white);">
+                            <i class="fas fa-shield-alt" style="color: var(--primary);"></i>
+                            <h4>Expert Validation</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section style="padding: 6rem 2rem; background: var(--background);">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">Our Technology</h2>
+                <p style="font-size: 1.1rem; color: var(--text-light);">Advanced algorithms powering your perfect skincare match</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="feature-card">
+                    <i class="fas fa-chart-line" style="font-size: 3rem;"></i>
+                    <h3>Data Analysis</h3>
+                    <p>We analyze 500+ skincare products and 10,000+ user reviews using advanced data science techniques to identify patterns and effectiveness.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-network-wired" style="font-size: 3rem;"></i>
+                    <h3>Neural Networks</h3>
+                    <p>Our deep learning models are trained on dermatological research and user feedback to understand complex skin-product relationships.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt" style="font-size: 3rem;"></i>
+                    <h3>Quality Assurance</h3>
+                    <p>Every recommendation undergoes multiple validation layers against clinical studies and expert dermatological opinions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section style="padding: 6rem 2rem; background: var(--white);">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">The Science Behind Beauty</h2>
+                <p style="font-size: 1.1rem; color: var(--text-light);">Combining technology with skincare expertise</p>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem;">
+                <div style="text-align: center;">
+                    <div style="width: 120px; height: 120px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                        <i class="fas fa-user-md" style="font-size: 3rem; color: white;"></i>
+                    </div>
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">Dermatologists</h3>
+                    <p style="color: var(--text-light);">Medical professionals ensuring scientific accuracy</p>
+                </div>
+                
+                <div style="text-align: center;">
+                    <div style="width: 120px; height: 120px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                        <i class="fas fa-laptop-code" style="font-size: 3rem; color: white;"></i>
+                    </div>
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">Data Scientists</h3>
+                    <p style="color: var(--text-light);">AI experts building intelligent algorithms</p>
+                </div>
+                
+                <div style="text-align: center;">
+                    <div style="width: 120px; height: 120px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                        <i class="fas fa-flask" style="font-size: 3rem; color: white;"></i>
+                    </div>
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">Chemists</h3>
+                    <p style="color: var(--text-light);">Experts in formulation and ingredient science</p>
+                </div>
+                
+                <div style="text-align: center;">
+                    <div style="width: 120px; height: 120px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                        <i class="fas fa-users" style="font-size: 3rem; color: white;"></i>
+                    </div>
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">Beauty Experts</h3>
+                    <p style="color: var(--text-light);">Industry professionals with practical experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}

@@ -1,0 +1,255 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- Enhanced Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Discover Your Perfect Skincare</h1>
+        <p>AI-powered personalized recommendations for glowing, healthy skin. Find your perfect routine from 500+ scientifically proven products.</p>
+        <a href="{{ url_for('services') }}" class="cta-button">
+            <i class="fas fa-magic"></i>
+            Get Personalized Recommendations
+        </a>
+    </div>
+</section>
+
+<!-- Hot Deals & Brands Section -->
+<!-- Hot Deals & Brands Section -->
+<section class="deals-section" style="padding: 4rem 2rem; background: linear-gradient(135deg, #fff5f7 0%, #ffeef2 100%);">
+    <div style="max-width: 1400px; margin: 0 auto;">
+        <!-- Section Header -->
+        <div style="text-align: center; margin-bottom: 4rem;">
+            <h2 style="font-size: 2.8rem; color: var(--primary); margin-bottom: 1rem; font-weight: 800;">🔥 FEATURED BRANDS & DEALS</h2>
+            <p style="font-size: 1.2rem; color: var(--text-light); max-width: 600px; margin: 0 auto;">
+                Discover amazing offers from your favorite skincare brands
+            </p>
+        </div>
+
+        <!-- Main Brand Showcase - Using your 4 images properly -->
+        <div class="brands-showcase" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-bottom: 4rem;">
+            <!-- Brand 1 - Large Spotlight -->
+            <div class="brand-spotlight-large" style="grid-column: span 2; background: linear-gradient(135deg, #ff6b9d 0%, #ff8eb4 100%); border-radius: 25px; padding: 3rem; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; box-shadow: var(--shadow-lg);">
+                <div class="brand-content">
+                    <div style="display: flex; align-items: center; gap: 1.5rem; margin-bottom: 2rem;">
+                        <img src="{{ url_for('static', filename='images/brands/imgg1.avif') }}" alt="Brand 1" style="width: 80px; height: 80px; object-fit: cover; border-radius: 15px; border: 3px solid rgba(255,255,255,0.3);">
+                        <div>
+                            <h3 style="color: white; font-size: 2.2rem; margin: 0 0 0.5rem 0; font-weight: 800;">PREMIUM BRAND</h3>
+                            <p style="color: rgba(255,255,255,0.9); margin: 0; font-size: 1.1rem;">Flagship Skincare Collection</p>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 2rem;">
+                        <p style="font-size: 2.5rem; font-weight: 800; color: #ffd700; margin: 0 0 0.5rem 0;">50% OFF</p>
+                        <p style="color: rgba(255,255,255,0.9); margin: 0 0 1rem 0; font-size: 1.1rem;">On orders above ₹1099</p>
+                        <p style="color: rgba(255,255,255,0.8); margin: 0; font-size: 0.9rem;">Limited time offer • Free delivery</p>
+                    </div>
+                    <button style="background: white; color: #ff6b9d; border: none; padding: 1rem 2rem; border-radius: 25px; font-weight: 700; font-size: 1.1rem; cursor: pointer; transition: all 0.3s ease;">
+                        SHOP COLLECTION <i class="fas fa-arrow-right" style="margin-left: 0.5rem;"></i>
+                    </button>
+                </div>
+                <div class="brand-visual" style="display: flex; justify-content: center;">
+                    <img src="{{ url_for('static', filename='images/brands/imgg2.avif') }}" alt="Brand Product" style="max-width: 300px; height: auto; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.2);">
+                </div>
+            </div>
+
+            <!-- Brand 2 & 3 - Side by side -->
+            <div class="brand-card" style="background: white; border-radius: 20px; padding: 2.5rem; box-shadow: var(--shadow); text-align: center; transition: all 0.3s ease;">
+                <img src="{{ url_for('static', filename='images/brands/imgg3.avif') }}" alt="Brand 2" style="width: 120px; height: 120px; object-fit: cover; border-radius: 20px; margin: 0 auto 1.5rem; border: 2px solid var(--border);">
+                <h4 style="color: var(--text-dark); margin: 0 0 0.5rem 0; font-size: 1.4rem; font-weight: 700;">MAYBELLINE</h4>
+                <p style="color: var(--text-light); margin: 0 0 1rem 0; font-size: 0.9rem;">New Launch Collection</p>
+                <p style="font-size: 1.8rem; font-weight: 800; color: var(--primary); margin: 0 0 1.5rem 0;">UP TO 50% OFF</p>
+                <button style="background: var(--gradient); color: white; border: none; padding: 0.8rem 1.5rem; border-radius: 20px; font-weight: 600; font-size: 0.9rem; cursor: pointer; width: 100%;">
+                    EXPLORE DEALS
+                </button>
+            </div>
+
+            <div class="brand-card" style="background: white; border-radius: 20px; padding: 2.5rem; box-shadow: var(--shadow); text-align: center; transition: all 0.3s ease;">
+                <img src="{{ url_for('static', filename='images/brands/imgg4.avif') }}" alt="Brand 3" style="width: 120px; height: 120px; object-fit: cover; border-radius: 20px; margin: 0 auto 1.5rem; border: 2px solid var(--border);">
+                <h4 style="color: var(--text-dark); margin: 0 0 0.5rem 0; font-size: 1.4rem; font-weight: 700;">CERAVE</h4>
+                <p style="color: var(--text-light); margin: 0 0 1rem 0; font-size: 0.9rem;">Skincare Essentials</p>
+                <p style="font-size: 1.8rem; font-weight: 800; color: var(--primary); margin: 0 0 1.5rem 0;">25% OFF</p>
+                <button style="background: var(--gradient); color: white; border: none; padding: 0.8rem 1.5rem; border-radius: 20px; font-weight: 600; font-size: 0.9rem; cursor: pointer; width: 100%;">
+                    SHOP NOW
+                </button>
+            </div>
+        </div>
+
+        <!-- Hot Deals Banner -->
+        <div class="hot-deals-banner" style="background: var(--gradient); color: white; padding: 2.5rem; border-radius: 25px; margin-bottom: 4rem; text-align: center; box-shadow: var(--shadow-lg);">
+            <div style="display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 1rem;">
+                <i class="fas fa-bolt" style="font-size: 2.5rem;"></i>
+                <h3 style="font-size: 2.2rem; margin: 0; font-weight: 800;">HOT DEALS LIVE NOW</h3>
+            </div>
+            <p style="font-size: 1.3rem; margin: 0; opacity: 0.95; font-weight: 600;">Limited time offers on premium skincare brands</p>
+        </div>
+
+        <!-- Brand Gallery - Showcasing all your images beautifully -->
+        <div class="brand-gallery" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-bottom: 4rem;">
+            <div class="gallery-item" style="text-align: center;">
+                <div class="image-container" style="width: 100%; height: 250px; margin-bottom: 1rem; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow);">
+                    <img src="{{ url_for('static', filename='images/brands/imgg1.avif') }}" alt="Brand 1" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <p style="font-weight: 600; color: var(--text-dark); margin: 0; font-size: 0.9rem;">PREMIUM</p>
+                <p style="color: var(--primary); font-weight: 700; margin: 0; font-size: 0.8rem;">50% OFF</p>
+            </div>
+            <div class="gallery-item" style="text-align: center;">
+                <div class="image-container" style="width: 100%; height: 250px; margin-bottom: 1rem; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow);">
+                    <img src="{{ url_for('static', filename='images/brands/imgg2.avif') }}" alt="Brand 2" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <p style="font-weight: 600; color: var(--text-dark); margin: 0; font-size: 0.9rem;">CERAVE</p>
+                <p style="color: var(--primary); font-weight: 700; margin: 0; font-size: 0.8rem;">40% OFF</p>
+            </div>
+            <div class="gallery-item" style="text-align: center;">
+                <div class="image-container" style="width: 100%; height: 250px; margin-bottom: 1rem; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow);">
+                    <img src="{{ url_for('static', filename='images/brands/imgg3.avif') }}" alt="Brand 3" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <p style="font-weight: 600; color: var(--text-dark); margin: 0; font-size: 0.9rem;">MAYBELLINE</p>
+                <p style="color: var(--primary); font-weight: 700; margin: 0; font-size: 0.8rem;">25% OFF</p>
+            </div>
+            <div class="gallery-item" style="text-align: center;">
+                <div class="image-container" style="width: 100%; height: 250px; margin-bottom: 1rem; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow);">
+                    <img src="{{ url_for('static', filename='images/brands/imgg4.avif') }}" alt="Brand 4" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <p style="font-weight: 600; color: var(--text-dark); margin: 0; font-size: 0.9rem;">LUXURY</p>
+                <p style="color: var(--primary); font-weight: 700; margin: 0; font-size: 0.8rem;">30% OFF</p>
+            </div>
+        </div>
+
+        <!-- Special Offer Section -->
+        <div class="special-offer" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border-radius: 25px; padding: 3rem; text-align: center; box-shadow: var(--shadow-lg);">
+            <h3 style="font-size: 2.5rem; margin: 0 0 1rem 0; font-weight: 800;">MVP DEALS ACTIVATED! 🚀</h3>
+            <p style="font-size: 1.3rem; margin: 0 0 2rem 0; opacity: 0.9;">Unbeatable offers on your favorite brands</p>
+            <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+                <div style="text-align: center;">
+                    <p style="font-size: 2rem; font-weight: 800; color: #ffd700; margin: 0;">50%</p>
+                    <p style="margin: 0; opacity: 0.9;">Maximum Discount</p>
+                </div>
+                <div style="text-align: center;">
+                    <p style="font-size: 2rem; font-weight: 800; color: #ffd700; margin: 0;">4+</p>
+                    <p style="margin: 0; opacity: 0.9;">Premium Brands</p>
+                </div>
+                <div style="text-align: center;">
+                    <p style="font-size: 2rem; font-weight: 800; color: #ffd700; margin: 0;">24H</p>
+                    <p style="margin: 0; opacity: 0.9;">Limited Time</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Features Section -->
+<section class="features">
+    <div class="features-container">
+        <div class="features-header">
+            <h2>Why Choose GlowGuide?</h2>
+            <p>Advanced technology meets skincare expertise for truly personalized recommendations</p>
+        </div>
+        
+        <div class="feature-grid">
+            <div class="feature-card">
+                <i class="fas fa-robot"></i>
+                <h3>AI-Powered Analysis</h3>
+                <p>Our advanced algorithms analyze your unique skin profile, concerns, and preferences to provide scientifically-backed product recommendations.</p>
+            </div>
+            
+            <div class="feature-card">
+                <i class="fas fa-database"></i>
+                <h3>500+ Curated Products</h3>
+                <p>Access our extensive database of skincare products from luxury brands to affordable gems, all carefully curated and reviewed.</p>
+            </div>
+            
+            <div class="feature-card">
+                <i class="fas fa-user-md"></i>
+                <h3>Expert Validation</h3>
+                <p>Every recommendation is validated against dermatological research and thousands of real user reviews for proven effectiveness.</p>
+            </div>
+            
+            <div class="feature-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Instant Results</h3>
+                <p>Get personalized recommendations instantly. No waiting, no guesswork - just science-backed skincare solutions.</p>
+            </div>
+            
+            <div class="feature-card">
+                <i class="fas fa-heart"></i>
+                <h3>Skin Type Specific</h3>
+                <p>Whether you have oily, dry, combination, or sensitive skin, we find products specifically formulated for your needs.</p>
+            </div>
+            
+            <div class="feature-card">
+                <i class="fas fa-star"></i>
+                <h3>Budget Friendly</h3>
+                <p>Find products that fit your budget without compromising on quality. Luxury to drugstore - we have options for everyone.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats" style="background: var(--gradient-light); padding: 4rem 2rem; text-align: center;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+            <div>
+                <h3 style="font-size: 2.5rem; color: var(--white); margin-bottom: 0.5rem;">500+</h3>
+                <p style="color: var(--white); font-weight: 500;">Skincare Products</p>
+            </div>
+            <div>
+                <h3 style="font-size: 2.5rem; color: var(--white); margin-bottom: 0.5rem;">50+</h3>
+                <p style="color: var(--white); font-weight: 500;">Premium Brands</p>
+            </div>
+            <div>
+                <h3 style="font-size: 2.5rem; color: var(--white); margin-bottom: 0.5rem;">10K+</h3>
+                <p style="color: var(--white); font-weight: 500;">Happy Users</p>
+            </div>
+            <div>
+                <h3 style="font-size: 2.5rem; color: var(--white); margin-bottom: 0.5rem;">98%</h3>
+                <p style="color: var(--white); font-weight: 500;">Satisfaction Rate</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section style="background: var(--white); padding: 6rem 2rem; text-align: center;">
+    <div style="max-width: 600px; margin: 0 auto;">
+        <h2 style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1.5rem;">Ready for Better Skin?</h2>
+        <p style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 2.5rem;">
+            Join thousands of users who found their perfect skincare routine through GlowGuide. Start your journey to healthier skin today.
+        </p>
+        <a href="{{ url_for('services') }}" class="cta-button" style="display: inline-flex; align-items: center; gap: 0.5rem;">
+            <i class="fas fa-play"></i>
+            Start Your Skin Journey
+        </a>
+    </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Add hover effects for deal cards
+    document.addEventListener('DOMContentLoaded', function() {
+        const dealCards = document.querySelectorAll('.deal-card');
+        const dealButtons = document.querySelectorAll('.deal-button');
+        
+        dealCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px)';
+                this.style.boxShadow = '0 20px 40px rgba(231, 84, 128, 0.3)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'var(--shadow)';
+            });
+        });
+        
+        dealButtons.forEach(button => {
+            button.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateX(5px)';
+            });
+            
+            button.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateX(0)';
+            });
+        });
+    });
+</script>
+{% endblock %}

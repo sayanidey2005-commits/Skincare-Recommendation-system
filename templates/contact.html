@@ -1,0 +1,165 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="contact-container">
+    <!-- Hero Section -->
+    <section class="hero" style="padding: 6rem 2rem 4rem;">
+        <div class="hero-content">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you. Contact us for questions, collaborations, or skincare advice.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section style="padding: 4rem 2rem; background: var(--white);">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;">
+                <!-- Contact Form -->
+                <div>
+                    <div class="feature-card" style="text-align: left;">
+                        <h2 style="color: var(--primary); margin-bottom: 2rem; font-size: 2rem;">Send us a Message</h2>
+                        <form id="contactForm" style="display: grid; gap: 1.5rem;">
+                            <div style="display: grid; gap: 1rem;">
+                                <label style="font-weight: 600; color: var(--text-dark);">Full Name</label>
+                                <input type="text" style="padding: 1rem; border: 2px solid var(--border); border-radius: 10px; font-size: 1rem; transition: all 0.3s ease;" required>
+                            </div>
+                            
+                            <div style="display: grid; gap: 1rem;">
+                                <label style="font-weight: 600; color: var(--text-dark);">Email Address</label>
+                                <input type="email" style="padding: 1rem; border: 2px solid var(--border); border-radius: 10px; font-size: 1rem; transition: all 0.3s ease;" required>
+                            </div>
+                            
+                            <div style="display: grid; gap: 1rem;">
+                                <label style="font-weight: 600; color: var(--text-dark);">Subject</label>
+                                <input type="text" style="padding: 1rem; border: 2px solid var(--border); border-radius: 10px; font-size: 1rem; transition: all 0.3s ease;" required>
+                            </div>
+                            
+                            <div style="display: grid; gap: 1rem;">
+                                <label style="font-weight: 600; color: var(--text-dark);">Message</label>
+                                <textarea style="padding: 1rem; border: 2px solid var(--border); border-radius: 10px; font-size: 1rem; min-height: 150px; resize: vertical; transition: all 0.3s ease;" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="recommend-btn" style="margin-top: 1rem;">
+                                <i class="fas fa-paper-plane"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <div style="margin-bottom: 3rem;">
+                        <h2 style="color: var(--primary); margin-bottom: 2rem; font-size: 2rem;">Contact Information</h2>
+                        <p style="color: var(--text-light); line-height: 1.6;">
+                            Have questions about our technology or want to collaborate? 
+                            We're here to help you achieve your skincare goals.
+                        </p>
+                    </div>
+
+                    <div style="display: grid; gap: 2rem;">
+                        <div style="display: flex; align-items: start; gap: 1rem; padding: 1.5rem; background: var(--background); border-radius: 15px;">
+                            <div style="width: 50px; height: 50px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-map-marker-alt" style="color: white;"></i>
+                            </div>
+                            <div>
+                                <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Address</h3>
+                                <p style="color: var(--text-light); margin: 0;">123 Beauty Street<br>Skincare City, SC 12345</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: start; gap: 1rem; padding: 1.5rem; background: var(--background); border-radius: 15px;">
+                            <div style="width: 50px; height: 50px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-phone" style="color: white;"></i>
+                            </div>
+                            <div>
+                                <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Phone</h3>
+                                <p style="color: var(--text-light); margin: 0;">+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: start; gap: 1rem; padding: 1.5rem; background: var(--background); border-radius: 15px;">
+                            <div style="width: 50px; height: 50px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-envelope" style="color: white;"></i>
+                            </div>
+                            <div>
+                                <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Email</h3>
+                                <p style="color: var(--text-light); margin: 0;">hello@glowguide.com</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: start; gap: 1rem; padding: 1.5rem; background: var(--background); border-radius: 15px;">
+                            <div style="width: 50px; height: 50px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <i class="fas fa-clock" style="color: white;"></i>
+                            </div>
+                            <div>
+                                <h3 style="color: var(--primary); margin-bottom: 0.5rem;">Business Hours</h3>
+                                <p style="color: var(--text-light); margin: 0;">
+                                    Monday - Friday: 9:00 AM - 6:00 PM<br>
+                                    Saturday: 10:00 AM - 4:00 PM<br>
+                                    Sunday: Closed
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div style="margin-top: 3rem;">
+                        <h3 style="color: var(--primary); margin-bottom: 1rem;">Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="padding: 6rem 2rem; background: var(--background);">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;">Frequently Asked Questions</h2>
+                <p style="color: var(--text-light);">Quick answers to common questions</p>
+            </div>
+            
+            <div style="display: grid; gap: 1.5rem;">
+                <div class="feature-card" style="text-align: left;">
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">How accurate are the recommendations?</h3>
+                    <p style="color: var(--text-light); margin: 0;">
+                        Our AI algorithms achieve 95% accuracy in matching products to skin types based on thousands of user reviews and dermatological research.
+                    </p>
+                </div>
+                
+                <div class="feature-card" style="text-align: left;">
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">Is my data secure?</h3>
+                    <p style="color: var(--text-light); margin: 0;">
+                        Yes, we take data privacy seriously. All personal information is encrypted and we never share your data with third parties.
+                    </p>
+                </div>
+                
+                <div class="feature-card" style="text-align: left;">
+                    <h3 style="color: var(--primary); margin-bottom: 1rem;">Do you update the product database?</h3>
+                    <p style="color: var(--text-light); margin: 0;">
+                        We continuously update our database with new products and user reviews to ensure our recommendations remain current and effective.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        showNotification('Message sent successfully! We\'ll get back to you within 24 hours.', 'success');
+        this.reset();
+    });
+</script>
+{% endblock %}
